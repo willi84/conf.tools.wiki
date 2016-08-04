@@ -15,8 +15,12 @@ Welcome to the conf.tools wiki!
 * workshops
 
 ## Features
+### Technik
+* pm2-Überwachung von WLAN, Moderation, Zeit, Plattform etc.
+### User
 * Push-Notification über Updates
 * Ticketsystem
+* https://engelsystem.de/
 
 ## development
 * standards zu coding, commiting, doku, tests
