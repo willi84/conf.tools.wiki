@@ -15,6 +15,7 @@ important todolist 4 confs, e.g.
 - github, slides instatli
 - rating
 - getting data form experice of conf orgs
+- feedback tool
 - supporter network
 - tshirts, giveaways
 - vorschläge für service partner je städte (venues, catering)
