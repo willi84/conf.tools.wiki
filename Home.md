@@ -9,3 +9,11 @@ important todolist 4 confs, e.g.
 - getting notes instant
 - simultanious shwoing text to spoken word
 - video recording 
+- code of conduct
+- diversity support
+- reisen support
+- github, slides instatli
+- rating
+- getting data form experice of conf orgs
+- supporter network
+- tshirts, giveaways
