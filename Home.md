@@ -17,3 +17,4 @@ important todolist 4 confs, e.g.
 - getting data form experice of conf orgs
 - supporter network
 - tshirts, giveaways
+- vorschläge für service partner je städte (venues, catering)
