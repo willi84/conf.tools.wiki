@@ -12,9 +12,12 @@ Welcome to the conf.tools wiki!
 ## Zielgruppe
 * dev confs
 * meetups
-* workshops
+* workshops-System like von symetrics
 
 ## Features
+* Slack bzw. mattermost
+* Feedback
+
 ### Technik
 * pm2-Überwachung von WLAN, Moderation, Zeit, Plattform etc.
 ### User
