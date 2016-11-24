@@ -24,6 +24,8 @@ Welcome to the conf.tools wiki!
 * Push-Notification über Updates
 * Ticketsystem
 * https://engelsystem.de/
+* https://github.com/racke/yact (Todo)
+* http://act.yapc.eu/lpw2016/ (Konferenz-Verbund mit vielen Funktionalitäten, Todo: ausarbeiten)
 
 ## development
 * standards zu coding, commiting, doku, tests
