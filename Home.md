@@ -19,3 +19,5 @@ important todolist 4 confs, e.g.
 - supporter network
 - tshirts, giveaways
 - vorschläge für service partner je städte (venues, catering)
+- krankheiten abfragen, gegen Unterzuckerung was auslegen, Anfahrt krankenwagen
+- interviews führen
